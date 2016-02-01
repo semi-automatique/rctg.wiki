@@ -1,5 +1,7 @@
 10 barres | Préparation : 15 min | Cuisson : 10 min
 
+![Les barres](https://ci3.googleusercontent.com/proxy/ngnCqt1jzdrS0dsVWV-9-FC-FNeilxOME1PjS6YeF4MO7MF3pXKB_EqL0TW7MQmFb1IYkkXYYAm6XfPBmoP8xMnQLIRc6JS3dSgp0ht6p4VEAyT_Bz7vZX3ADR7GPBZCzMs6Roc8T5UPQwyxr6zr4pTpc1zQ43MtaaMAgIkU=s0-d-e1-ft#https://gallery.mailchimp.com/70cb0c5a9381ca5f610d122da/images/619d8813-07e5-46fb-ac63-617f276c5514.jpeg)
+
 ### Ingrédients
 - 250 ml (1 tasse) de dattes hachées
 - 250 ml (1 tasse) d’eau
