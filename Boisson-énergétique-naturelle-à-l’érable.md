@@ -1,3 +1,5 @@
+![Boisson énergétique naturelle à l’érable](https://ci6.googleusercontent.com/proxy/8xYXtr3zN4a4I-R_9XJmquguvp5JnlurYAcB7w_r6o3swAUWGjDPCxIylVgdVLTjafHcO9Y_qZTkk3mSX2JhNPiZgsBswF-fCssuAnGnNsYiJxByhznftUhdMNFyzrMXAic5gVboBGJVH3O6zg96Ze84zE8E6KM8RDSK6BRU=s0-d-e1-ft#https://gallery.mailchimp.com/70cb0c5a9381ca5f610d122da/images/fafb8523-ce18-4f7e-8588-3deead82e1da.jpeg)
+
 ### Ingrédients
 - 875 ml (3 ½ tasses) d’eau froide
 - 60 ml (¼ tasse) de jus d’orange
