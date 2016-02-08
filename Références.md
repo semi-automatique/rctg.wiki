@@ -1,0 +1,1 @@
+[Présentation du tableau de la valeur nutritive](http://www.inspection.gc.ca/aliments/etiquetage/l-etiquetage-des-aliments-pour-l-industrie/etiquetage-nutritionnel/presentation/fra/1387664849974/1387664998059?chap=0), Agence canadienne d'inspection des aliments
