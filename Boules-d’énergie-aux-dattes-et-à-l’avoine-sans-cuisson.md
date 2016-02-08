@@ -1,5 +1,7 @@
 Préparation : 15 min | Repos : 15 min | Réfrigération : 1 h
 
+Donne 16 boules
+
 ### Ingrédients
 - 3/4 t (180 ml) de dattes dénoyautées
 - 1 1/2 t (375 ml) d'eau bouillante
@@ -25,10 +27,8 @@ chocolat. Mélanger jusqu'à ce que la préparation soit bien humectée.
 Réfrigérer 1 heure. (Les boules se conserveront jusqu'à 1 semaine au
 réfrigérateur.)
 
-Donne 16 boules
+### Valeur nutritive (pour 2 boules) :
 
-VALEURS NUTRITIVES
-POUR 2 BOULES: cal. 185; prot. 4; m.g. 6 g (2 g sat.); chol. 0 mg; gluc. 32 g; fibres 5 g; sodium
-75 mg.
+185 Calories | 6 g de gras (2 g sat.) | 4 g de protéines | 32 g de glucides | 5 g de fibres | sodium 75 mg. | cholestérol 0 mg.
 
 Coup de pouce, octobre 2015
