@@ -1,7 +1,6 @@
-Préparation : 15 min | Repos : 15 min | Réfrigération : 1 h
+Préparation : 15 min | Repos : 15 min | Réfrigération : 1 h | Donne 16 boules
 
-Donne 16 boules
-
+![Boules d’énergie aux dattes et à l’avoine sans cuisson](https://ci4.googleusercontent.com/proxy/rA55o1_JvfqUCKdD00mlGBPgDOIHeEoapyYX9U7jNzSjsrHByFcujy5_ysAGaFZsEzpVetu3tEBjh2buj-UZjko6YkJHVp5WItVhX6qyyU5XxHBwUxFCWKTogNTr7tr507Ym41cbEJ9LZfT0VkveCmp-rDnMis0DgXvxbjmx=s0-d-e1-ft#https://gallery.mailchimp.com/70cb0c5a9381ca5f610d122da/images/a95627a9-efb8-422a-8922-33f684144545.jpeg)
 ### Ingrédients
 - 3/4 t (180 ml) de dattes dénoyautées
 - 1 1/2 t (375 ml) d'eau bouillante
